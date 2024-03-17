@@ -10,7 +10,7 @@
 - Titulado en Desarrollo de aplicaciones multiplataforma (DAM)
 - Tengo muchas ganas e ilusión por aprender.
 - Contacto miguelreiriz14@gmail.com
-- Actualmente estoy aprendiendo más sobre JavaScript.
+- Actualmente estoy aprendiendo más sobre JavaScript y perfeccionando mis habilidades.
 
 <div align="left">
   <h3>Lenguajes y Herramientas</h3>
