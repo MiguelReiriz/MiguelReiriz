@@ -1,31 +1,29 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/zOvBKUUEERdNm/giphy.gif" width="200" />
-  <h1 align="center">Hola, Mi Nombre es Miguel</h1>
-  <h3 align="center"> Soy un Junior Sotfware Developer de La Coruña. Actualmente busco mi primer empleo en el mundo IT. </h3>
-</div>
+# Hola, soy Miguel Reiriz.
 
----
-### Sobre Mi:
+Desarrollador junior en formación en A Coruña (España). Me enfoco en backend con **Java y Spring Boot** y en desarrollo web con **JavaScript / TypeScript**.
 
-- Titulado en Desarrollo de aplicaciones multiplataforma (DAM)
-- Tengo muchas ganas e ilusión por aprender.
-- Contacto miguelreiriz14@gmail.com
-- Actualmente estoy aprendiendo más sobre JavaScript y perfeccionando mis habilidades.
+- Estudiante de 2º de Desarrollo de Aplicaciones Web (DAW). Titulado en Desarrollo de Aplicaciones Multiplataforma (DAM).
+- Experiencia formativa: 8 meses entre prácticas y beca.
+- Ampliando mi portfolio: backend con Spring Boot y una aplicación de finanzas personales en TypeScript.
+- Contacto: miguelreiriz14@gmail.com
 
-<div align="left">
-  <h3>Lenguajes y Herramientas</h3>
-  <div>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-plain.svg" tittle="JAVA" alt="Java" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" tittle="PYTHON" alt="Python" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-plain.svg" tittle="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain.svg" tittle="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/android/android-plain.svg" tittle="ANDROID" alt="Android" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" tittle="JAVASCRIPT" alt="JavaScript" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" tittle="MYSQL" alt="MySql" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-plain.svg" tittle="MONGODB" alt="MongoDB" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain.svg" tittle="POSTGRESQL" alt="PostreSQL" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-plain.svg" tittle="SQLITE" alt="Sqlite" width="40" height="40"/>&nbsp;
-   
+## Tecnologías
 
-    
-</div>
+- **Backend:** Java, Spring Boot, Spring Security (JWT), Spring Data JPA, Maven
+- **Bases de datos:** PostgreSQL, MySQL, SQLite
+- **Frontend:** JavaScript, TypeScript, HTML5, CSS3
+- **Otros:** Python, Git, GitHub
+
+## Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| [TaskManager](https://github.com/MiguelReiriz/TaskManager) | API REST de gestión de tareas con autenticación JWT y arquitectura en capas | Java, Spring Boot, JPA, PostgreSQL |
+| [personal-finance-dashboard](https://github.com/MiguelReiriz/personal-finance-dashboard) | Aplicación web para importar extractos CSV y visualizar finanzas personales (en desarrollo) | TypeScript, HTML |
+| [FinanceTrack](https://github.com/MiguelReiriz/FinanceTrack) | Primera versión de una web de finanzas personales | HTML, CSS, JavaScript |
+| [Spaces](https://github.com/MiguelReiriz/Spaces) | Backend para gestionar workspaces y carpetas | Java, Spring Boot, PostgreSQL |
+
+## Contacto
+
+- Email: miguelreiriz14@gmail.com
+- LinkedIn: www.linkedin.com/in/miguelreiriz
