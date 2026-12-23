@@ -20,7 +20,6 @@ Desarrollador junior en formación en A Coruña (España). Me enfoco en backend 
 |---|---|---|
 | [TaskManager](https://github.com/MiguelReiriz/TaskManager) | API REST de gestión de tareas con autenticación JWT y arquitectura en capas | Java, Spring Boot, JPA, PostgreSQL |
 | [personal-finance-dashboard](https://github.com/MiguelReiriz/personal-finance-dashboard) | Aplicación web para importar extractos CSV y visualizar finanzas personales (en desarrollo) | TypeScript, HTML |
-| [FinanceTrack](https://github.com/MiguelReiriz/FinanceTrack) | Primera versión de una web de finanzas personales | HTML, CSS, JavaScript |
 | [Spaces](https://github.com/MiguelReiriz/Spaces) | Backend para gestionar workspaces y carpetas | Java, Spring Boot, PostgreSQL |
 
 ## Contacto
